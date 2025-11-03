@@ -1,0 +1,5 @@
+{
+  "name": "AOC 画像アシスタント (AOC Image Assistant)",
+  "description": "簡単な質問に答えるか、説明を入力するだけで画像を生成できます。また、背景の削除や画質の向上などの編集機能も備えています。",
+  "requestFramePermissions": []
+}
